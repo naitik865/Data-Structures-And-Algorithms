@@ -17,6 +17,7 @@ Leetcode Problems
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/naitik865/Data-Structures-And-Algorithms/tree/master/0001-two-sum) |
+| [0242-valid-anagram](https://github.com/naitik865/Data-Structures-And-Algorithms/tree/master/0242-valid-anagram) |
 ## Two Pointers
 |  |
 | ------- |
@@ -32,6 +33,7 @@ Leetcode Problems
 ## Sorting
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/naitik865/Data-Structures-And-Algorithms/tree/master/0242-valid-anagram) |
 | [0977-squares-of-a-sorted-array](https://github.com/naitik865/Data-Structures-And-Algorithms/tree/master/0977-squares-of-a-sorted-array) |
 ## Sliding Window
 |  |
@@ -49,4 +51,5 @@ Leetcode Problems
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/naitik865/Data-Structures-And-Algorithms/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/naitik865/Data-Structures-And-Algorithms/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
