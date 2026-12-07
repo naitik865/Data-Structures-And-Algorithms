@@ -21,6 +21,7 @@ Leetcode Problems
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/naitik865/Data-Structures-And-Algorithms/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0125-valid-palindrome](https://github.com/naitik865/Data-Structures-And-Algorithms/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/naitik865/Data-Structures-And-Algorithms/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0977-squares-of-a-sorted-array](https://github.com/naitik865/Data-Structures-And-Algorithms/tree/master/0977-squares-of-a-sorted-array) |
 ## Binary Search
@@ -44,4 +45,8 @@ Leetcode Problems
 |  |
 | ------- |
 | [3925-concatenate-array-with-reverse](https://github.com/naitik865/Data-Structures-And-Algorithms/tree/master/3925-concatenate-array-with-reverse) |
+## String
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/naitik865/Data-Structures-And-Algorithms/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->
