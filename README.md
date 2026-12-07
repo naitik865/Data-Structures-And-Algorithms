@@ -11,6 +11,7 @@ Leetcode Problems
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/naitik865/Data-Structures-And-Algorithms/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/naitik865/Data-Structures-And-Algorithms/tree/master/0209-minimum-size-subarray-sum) |
 | [0977-squares-of-a-sorted-array](https://github.com/naitik865/Data-Structures-And-Algorithms/tree/master/0977-squares-of-a-sorted-array) |
+| [3925-concatenate-array-with-reverse](https://github.com/naitik865/Data-Structures-And-Algorithms/tree/master/3925-concatenate-array-with-reverse) |
 ## Hash Table
 |  |
 | ------- |
@@ -38,4 +39,8 @@ Leetcode Problems
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/naitik865/Data-Structures-And-Algorithms/tree/master/0209-minimum-size-subarray-sum) |
+## Simulation
+|  |
+| ------- |
+| [3925-concatenate-array-with-reverse](https://github.com/naitik865/Data-Structures-And-Algorithms/tree/master/3925-concatenate-array-with-reverse) |
 <!---LeetCode Topics End-->
