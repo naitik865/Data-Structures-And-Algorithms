@@ -8,6 +8,7 @@ Leetcode Problems
 | ------- |
 | [0001-two-sum](https://github.com/naitik865/Data-Structures-And-Algorithms/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/naitik865/Data-Structures-And-Algorithms/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0033-search-in-rotated-sorted-array](https://github.com/naitik865/Data-Structures-And-Algorithms/tree/master/0033-search-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/naitik865/Data-Structures-And-Algorithms/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/naitik865/Data-Structures-And-Algorithms/tree/master/0209-minimum-size-subarray-sum) |
 | [0977-squares-of-a-sorted-array](https://github.com/naitik865/Data-Structures-And-Algorithms/tree/master/0977-squares-of-a-sorted-array) |
@@ -28,6 +29,7 @@ Leetcode Problems
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/naitik865/Data-Structures-And-Algorithms/tree/master/0033-search-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/naitik865/Data-Structures-And-Algorithms/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/naitik865/Data-Structures-And-Algorithms/tree/master/0209-minimum-size-subarray-sum) |
 ## Sorting
